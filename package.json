@@ -28,7 +28,7 @@
     "tsx": "^4.23.13",
     "typescript": "latest",
     "vite": "latest",
-    "vitest": "latest",
+    "vitest": "^4.1.12",
     "wrangler": "latest"
   }
 }
